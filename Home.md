@@ -6,7 +6,7 @@ On the wiki, you will find 3 pages:
 
 * **Dependencies:** details on which libraries need to be installed.
 * **README:** basic documentation regarding the files and repository.
-* **Test questions:** the answers to the questions as requested.
+* **Answers to the test questions:** the answers to the questions as requested.
 
 Thanks again and best regards,
 
