@@ -24,19 +24,19 @@ When both scripts are launched, the API will be served using Flask and the sched
 
 **To query the API:**
 
-	The API has two endpoints:
+The API has two endpoints:
 
-	* /history : get all the data stored on the db so far
-	* /likes_count : get the current count of likes for a given page
+* /history : get all the data stored on the db so far
+* /likes_count : get the current count of likes for a given page
 
-	They both accept GET requests with the following parameters:
+They both accept GET requests with the following parameters:
 
-		* format: the type of format requestesd for the JSON output (possible values: linechart, table, multipage / default = table)
-		* page: the Facebook page to request data from (default = cocacolacanada)
+* format: the type of format requestesd for the JSON output (possible values: linechart, table, multipage / default = table)
+* page: the Facebook page to request data from (default = cocacolacanada)
 
-	Format for the GET request asked in the test: http://127.0.0.1:5000/[ENDPOINT]?format=[FORMAT]&page=[PAGE]
+Format for the GET request asked in the test: `http://127.0.0.1:5000/[ENDPOINT]?format=[FORMAT]&page=[PAGE]`
 
-	**GET request samples:**
+**GET request samples:**
 
-		* /likes_counts: http://127.0.0.1:5000/likes_count?&page=cocacolacanada
-		* /history: http://127.0.0.1:5000/history?format=multipage&page=cocacolacanada
+	/likes_counts: http://127.0.0.1:5000/likes_count?&page=cocacolacanada
+	/history: http://127.0.0.1:5000/history?format=multipage&page=cocacolacanada
