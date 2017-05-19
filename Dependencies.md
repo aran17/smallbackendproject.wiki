@@ -1,3 +1,5 @@
+Below are the dependencies for the app and scripts to run:
+
     Flask==0.10.1
     numpy==1.10.4
     pandas==0.18.1
