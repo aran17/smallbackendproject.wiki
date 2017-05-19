@@ -1,3 +1,10 @@
+Hello guys,
+
+Thank you for sending me the test. You will find on this repository my proposal to answer the questions. Please feel to contact me if you have any question or if you need additional information.
+
+Best regards,
+Alexandre
+
 # FB_SCRAPER CODE
 
 This repository contains the necessary files for the fb_scraper app to run. It contains the following files:
